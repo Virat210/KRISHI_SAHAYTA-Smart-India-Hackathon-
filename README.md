@@ -1,96 +1,159 @@
-# 🌱 KRISHI SAHAYTA – Smart Farming Assistant  
+# 🌱 KRISHI SAHAYTA – Smart Farming Assistant
 
-A project developed for **Smart India Hackathon (SIH)** to empower farmers with **AI-driven crop yield prediction and advisory support**.  
-The platform helps farmers make data-driven decisions about crop selection, irrigation, and fertilizer management, ultimately increasing productivity and sustainability.  
+A project developed for **Smart India Hackathon (SIH)** to empower farmers with **AI-driven crop yield prediction and advisory support**.
 
----
-
-## 🚩 Problem Statement  
-Farmers often face challenges like:  
-- Lack of reliable data on crop yield predictions.  
-- Dependence on traditional practices leading to reduced productivity.  
-- Difficulty in accessing modern farming insights due to language and accessibility barriers.  
+The platform helps farmers make data-driven decisions about crop selection, irrigation, and fertilizer management, ultimately increasing productivity and sustainability.
 
 ---
 
-## 💡 Our Solution  
-**KISAN SAHAYTA** provides a **one-stop AI-powered web application** that:  
-- 📊 Predicts crop yield using **Machine Learning models** trained on agricultural datasets.  
-- 🌦️ Considers soil parameters, weather conditions, and crop type.  
-- 💻 Offers a **farmer-friendly interface** for easy input and instant insights.  
-- 🌍 Supports **multiple languages** for inclusivity.  
-- 🚀 Can be scaled and integrated with government schemes & databases.  
+## 🚩 Problem Statement
+
+Farmers often face challenges like:
+- Lack of reliable data on crop yield predictions.
+- Dependence on traditional practices leading to reduced productivity.
+- Difficulty in accessing modern farming insights due to language and accessibility barriers.
 
 ---
 
-## 🛠️ Tech Stack  
-- **Frontend:** React.js, Tailwind CSS  
-- **Backend:** FastAPI (Python)  
-- **Machine Learning:** Scikit-learn, Pandas, NumPy  
-- **Database:** SQLite / PostgreSQL  
-- **Deployment:** Docker, Render/Heroku (or chosen platform)  
+## 💡 Our Solution
+
+**KRISHI SAHAYTA** provides a one-stop AI-powered web application that:
+
+- 📊 Predicts crop yield using **Machine Learning models** trained on agricultural datasets.
+- 🌦️ Considers soil parameters, weather conditions, and crop-related features.
+- 💻 Offers a farmer-friendly interface for easy input and instant insights.
+- 🌍 Supports multiple languages for inclusivity.
+- 🚀 Can be scaled and integrated with government schemes and agricultural databases.
 
 ---
 
-## 📂 Repository Structure  
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Backend:** Python, FastAPI
+- **API Communication:** REST API, JSON
+- **Machine Learning:** Scikit-learn
+- **ML Algorithm:** Random Forest Regressor
+- **Data Processing:** Pandas, NumPy
+- **Model Persistence:** Joblib (Pickle-based model artifacts)
+- **Dataset:** CSV
+- **Frontend Deployment:** Vercel
+- **Backend Deployment:** Render
+
+---
+
+## 📂 Repository Structure
+
+```text
+KRISHI-SAHAYTA/
+│
+├── app.py                      # FastAPI backend and API routes
+├── train_model.py              # ML model training script
+├── requirements.txt             # Python dependencies
+│
+├── data/
+│   └── Sample_Data.csv         # Agricultural dataset
+│
+├── models/
+│   └── model_features.pkl      # Saved model feature information
+│
+├── crop_yield_model.pkl        # Trained ML model artifact
+│
+├── index.html                  # Frontend entry page
+├── CSS files                   # Frontend styling
+├── JavaScript files            # Frontend functionality
+│
+└── README.md                   # Project documentation
 ```
-- backend/ # FastAPI backend with ML model
-  - main.py # API routes
-  - model.pkl # Trained ML model
-  - requirements.txt
-- frontend/ # React.js frontend
-  - src/
-  - public/
-  - package.json
-- data/ # Dataset files (crop_yield.xlsx, data_core.xlsx, etc.)
-- notebooks/ # Jupyter notebooks for model training & experiments
-- docs/ # Project documentation, presentations
-- README.md # Project overview (this file)
-```
-
 
 ---
 
-## ⚙️ Installation & Setup  
+## ⚙️ Installation & Setup
 
-### 1. Clone the repository 
-bash
-git clone https://github.com/your-username/sih-kisan-sahayta.git
-cd sih-kisan-sahayta
+### 1. Clone the repository
 
-### 2. Backend Setup (Fast API and ML Model)
-cd backend
+```bash
+git clone https://github.com/Virat210/KISAN_SAHAYTA.git
+
+cd KISAN_SAHAYTA
+```
+
+### 2. Backend Setup (FastAPI and ML Model)
+
+Install the required Python dependencies:
+
+```bash
 pip install -r requirements.txt
-uvicorn main:app --reload
-Backend will run on: http://127.0.0.1:8000
+```
+
+Start the FastAPI backend:
+
+```bash
+uvicorn app:app --reload
+```
+
+Backend will run on:
+
+`http://127.0.0.1:8000`
+
+FastAPI interactive API documentation:
+
+`http://127.0.0.1:8000/docs`
 
 ### 3. Frontend Setup
-cd frontend
-npm install
-npm start
-Frontend will run on: http://localhost:3000
+
+The frontend is developed using HTML, CSS, and JavaScript.
+
+- Open the project's `index.html` file in your browser.
+- Alternatively, use the VS Code Live Server extension to run the frontend locally.
 
 ---
 
 ## 🎯 Features
-- ✅ AI-powered crop yield prediction
-- ✅ Real-time weather & soil data integration
-- ✅ Multilingual farmer-friendly UI
-- ✅ Lightweight farmer-friendly UI
-- ✅ Open for integration with government databases
+
+- ✅ AI-powered crop yield prediction.
+- ✅ Machine Learning-based agricultural insights.
+- ✅ Soil and weather parameter-based analysis.
+- ✅ Farmer-friendly web interface.
+- ✅ Multilingual support for accessibility.
+- ✅ REST API integration between frontend and backend.
+- ✅ Scalable architecture for future agricultural integrations.
+
+---
+
+## 🤖 Machine Learning Pipeline
+
+The project follows a structured Machine Learning workflow:
+
+1. **Data Collection:** Acquiring agricultural data containing relevant input features and crop yield information.
+2. **Data Preprocessing:** Cleaning and preparing the dataset for model training.
+3. **Feature Engineering:** Preparing relevant features for the prediction model.
+4. **Model Training:** Training the Random Forest Regressor using Scikit-learn.
+5. **Model Evaluation:** Evaluating model performance using appropriate regression metrics.
+6. **Model Persistence:** Saving the trained model and required feature information using Joblib.
+7. **Prediction:** Using the trained model to generate crop yield predictions through the FastAPI backend.
 
 ---
 
 ## 🚀 Future Scope
-- Integration with **IOT-based sensors** for real time soil data.
-- Mobile app development for wider accessibility.
-- Direct linkage with **government subsidy schemes**.
-- AI chatbot assistant for farmer queries.
 
-## 👥 Team - HackersInc
+- Integration of **IoT-based sensors** for real-time soil data.
+- Mobile application development for wider accessibility.
+- Direct linkage with government subsidy schemes.
+- AI chatbot assistant for farmer queries.
+- Integration with additional agricultural and weather databases.
+
+---
+
+## 👥 Team – HackersInc
+
 - Vishnukant Bajpai
-- Naman Kumar Bansal 
+- Naman Kumar Bansal
 - Saad Khan
 - Virat Singh
 - Nikita
 - Ankit Singh
+
+---
+
+**Built with ❤️ for smarter and more sustainable agriculture.**
