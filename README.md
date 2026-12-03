@@ -1,4 +1,4 @@
-# 🌱 KISAN SAHAYTA – Smart Farming Assistant  
+# 🌱 KRISHI SAHAYTA – Smart Farming Assistant  
 
 A project developed for **Smart India Hackathon (SIH)** to empower farmers with **AI-driven crop yield prediction and advisory support**.  
 The platform helps farmers make data-driven decisions about crop selection, irrigation, and fertilizer management, ultimately increasing productivity and sustainability.  
