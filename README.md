@@ -147,13 +147,12 @@ The project follows a structured Machine Learning workflow:
 
 ## 👥 Team – HackersInc
 
-- Vishnukant Bajpai
+- Virat Singh
 - Naman Kumar Bansal
 - Saad Khan
-- Virat Singh
+- Vishnukant Bajpai
 - Nikita
 - Ankit Singh
 
 ---
 
-**Built with ❤️ for smarter and more sustainable agriculture.**
